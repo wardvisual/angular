@@ -28,7 +28,7 @@
     "tsickle": "file:../../node_modules/tsickle"
   },
   "scripts": {
-    "build": "yarn ngc && yarn rollup -c rollup.config.mjs && yarn closure",
+    "build": "node init && yarn ngc && yarn rollup -c rollup.config.mjs && yarn closure",
     "closure": "google-closure-compiler --flagfile closure.conf",
     "test": "yarn build && concurrently \"yarn run serve\" \"yarn run protractor\" --kill-others --success first && yarn test-locale-folder",
     "test-locale-folder": "node test-locale-folder.js",

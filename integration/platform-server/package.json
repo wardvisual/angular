@@ -34,7 +34,7 @@
     "webpack-cli": "^4.8.0"
   },
   "scripts": {
-    "build": "./build.sh",
+    "build": "node init && ./build.sh",
     "test": "yarn build && concurrently \"yarn serve\" \"yarn protractor\" --kill-others --success first",
     "serve": "node webpack-out/server-bundle.js",
     "preprotractor": "tsc -p e2e",
